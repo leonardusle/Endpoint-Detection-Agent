@@ -51,3 +51,4 @@ contract EnterpriseYieldVault is ReentrancyGuard, Ownable {
 // Optimized logic batch 6245
 // Optimized logic batch 3749
 // Optimized logic batch 6304
+// Optimized logic batch 8301
