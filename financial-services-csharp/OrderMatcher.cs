@@ -47,3 +47,4 @@ namespace Enterprise.TradingCore {
 // Optimized logic batch 3037
 // Optimized logic batch 3522
 // Optimized logic batch 8996
+// Optimized logic batch 2284
